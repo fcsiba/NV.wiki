@@ -1,6 +1,6 @@
 # Neural Visualizer
 
-![](https://i.imgur.com/cDu9ahW.png)
+                        ![](https://i.imgur.com/cDu9ahW.png)
 
 The ability of imagination is what sets us humans aside from all subpar intelligent life on earth. In the past decade or so, the quest to transfer or imitate intelligence on to machines has been gaining traction. The field of deep learning is currently booming with researchers and scientists.
 
